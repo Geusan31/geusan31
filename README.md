@@ -1,91 +1,91 @@
 <div align="center">
 
-<img src="https://avatars.githubusercontent.com/u/85786160?v=4&s=120" width="96" alt="Geusan Edurais" />
+<img src="assets/hero.svg" width="100%" alt="Geusan Edurais Aria Daffa - Fullstack Developer · SE Student @ Tel-U" />
 
-# Geusan Edurais Aria Daffa
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Geusan31)
+[![Portfolio](https://img.shields.io/badge/Portfolio-8957e5?style=for-the-badge&logo=vercel&logoColor=white)](https://geusanedurais.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/geusanedurais)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/raissan_31/)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:edurais.ariadaffa@gmail.com)
+![Views](https://komarev.com/ghpvc/?username=Geusan31&style=for-the-badge&color=8957e5)
 
-### ⚡ Fullstack Developer &nbsp;·&nbsp; 🇮🇩 Purwokerto, Indonesia &nbsp;·&nbsp; 🎓 Software Engineering @ Telkom University Purwokerto
+## 👨‍💻 Tentang Saya
+Halo! Saya **Geusan Edurais Aria Daffa**, **Fullstack Developer** dari Indonesia dan mahasiswa Software Engineering di Telkom University Purwokerto. Saya senang membangun produk digital utuh — dari rancangan database dan REST API hingga antarmuka yang dinamis dan intuitif.
 
-*I build end-to-end web applications — from database schema and API architecture to polished, responsive interfaces. Ship complete products, not just screens.*
+```ts
+const geusan = {
+  role: "Fullstack Developer",
+  web: ["Next.js", "React", "TypeScript", "Tailwind"],
+  backend: ["NestJS", "Express", "Laravel"],
+  mobile: ["Flutter"],
+  data: ["PostgreSQL", "MySQL", "Prisma"],
+};
+```
 
-</div>
+## ⚡ Apa yang bisa saya kerjakan
+<img src="assets/skills.svg" width="100%" alt="Frontend, Backend, Laravel, Mobile, Database, Design" />
 
-<a href="https://github.com/Geusan31">GitHub</a> · <a href="https://geusanedurais.vercel.app/">Website</a> · <a href="https://www.linkedin.com/in/geusanedurais">LinkedIn</a> · <a href="https://www.instagram.com/raissan_31/">Instagram</a> · <a href="mailto:edurais.ariadaffa@gmail.com">Email</a>
+## 🧰 Tech Stack
+<img src="https://skillicons.dev/icons?i=js,ts,php,react,nextjs,tailwind,laravel,express,nestjs,flutter,mysql,postgres,prisma,git,github,figma,postman,vercel,netlify&perline=7" alt="tech stack" />
 
----
+## 🚀 Project Pilihan
+<table>
+<tr>
+<td width="50%" valign="top">
 
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-graph?username=Geusan31&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F85786160%3Fv%3D4&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/map-graph?username=Geusan31&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F85786160%3Fv%3D4&mode=dark&v=2026-11-11" width="100%" alt="A map of Geusan31's projects" />
-</picture>
+### 🎮 [Indo Kreasi](https://github.com/Geusan31/indo-kreasi)
+Website studio game bergaya voxel 3D, dengan pencarian dan filter katalog game.<br/><br/>`React 19` `Vite` `TypeScript`
 
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-legend?username=Geusan31&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/map-legend?username=Geusan31&mode=dark&v=2026-11-11" width="100%" alt="Languages on the map" />
-</picture>
+</td>
+<td width="50%" valign="top">
 
-### Up close
+### 🍳 [RecipeMate API](https://github.com/Geusan31/recipe_mate_backend)
+REST API resep dengan CRUD lengkap, arsitektur MVC, JWT &amp; Prisma, serta penanganan error.<br/><br/>`NestJS` `TypeScript` `PostgreSQL`
 
-<a href="https://github.com/Geusan31/komikinaja"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=Geusan31&i=0&r=komikinaja&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=Geusan31&i=0&r=komikinaja&mode=dark&v=2026-11-11" width="49%" alt="komikinaja: Manga reader web app (TypeScript)" /></picture></a> <a href="https://github.com/Geusan31/recipe_mate"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=Geusan31&i=1&r=recipe_mate&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=Geusan31&i=1&r=recipe_mate&mode=dark&v=2026-11-11" width="49%" alt="recipe_mate: Frontend of a fullstack recipe app" /></picture></a>
+</td>
+</tr>
+<tr>
+<td valign="top">
 
-<a href="https://github.com/Geusan31/recipe_mate_backend"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=Geusan31&i=2&r=recipe_mate_backend&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=Geusan31&i=2&r=recipe_mate_backend&mode=dark&v=2026-11-11" width="49%" alt="recipe_mate_backend: TypeScript API backend" /></picture></a> <a href="https://github.com/Geusan31/indo-kreasi"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=Geusan31&i=3&r=indo-kreasi&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=Geusan31&i=3&r=indo-kreasi&mode=dark&v=2026-11-11" width="49%" alt="indo-kreasi: Game development landing page" /></picture></a>
+### 📚 [Gemar Baca](https://github.com/Geusan31/gemarbaca)
+Perpustakaan digital supaya membaca lebih mudah tanpa harus ke perpustakaan fisik.
 
-> **Fullstack spotlight:** `recipe_mate` + `recipe_mate_backend` — client app and TypeScript API built as one complete product.
+</td>
+<td valign="top">
 
----
+### 🎬 [Miraeflix](https://github.com/Geusan31/miraeflix)
+Aplikasi katalog film yang dibangun dengan Dart.<br/><br/>`Dart`
 
-### 🛠️ Fullstack Stack
+</td>
+</tr>
+</table>
 
-<p align="center">
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://img.shields.io/badge/JavaScript-%23F7DF1E?style=for-the-badge&logo=javascript&logoColor=%23323330" alt="JavaScript"/></a>
-  <a href="https://www.typescriptlang.org/"><img src="https://img.shields.io/badge/TypeScript-%23007ACC?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"/></a>
-  <a href="https://www.php.net"><img src="https://img.shields.io/badge/PHP-%23777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP"/></a>
-  <a href="https://dart.dev/"><img src="https://img.shields.io/badge/Dart-%230175C2?style=for-the-badge&logo=dart&logoColor=white" alt="Dart"/></a>
-</p>
+**Fullstack spotlight:** [recipe_mate](https://github.com/Geusan31/recipe_mate) + [recipe_mate_backend](https://github.com/Geusan31/recipe_mate_backend) — client app dan API dalam satu produk utuh.
 
-<p align="center">
-  <a href="https://nextjs.org/"><img src="https://img.shields.io/badge/Next.js-black?style=for-the-badge&logo=next.js&logoColor=white" alt="Next.js"/></a>
-  <a href="https://react.dev/"><img src="https://img.shields.io/badge/React-%2361DAFB?style=for-the-badge&logo=react&logoColor=white" alt="React"/></a>
-  <a href="https://tailwindcss.com/"><img src="https://img.shields.io/badge/Tailwind-%2338B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind CSS"/></a>
-  <a href="https://daisyui.com/"><img src="https://img.shields.io/badge/DaisyUI-5A0EF8?style=for-the-badge&logo=daisyui&logoColor=white" alt="DaisyUI"/></a>
-  <a href="https://flutter.dev/"><img src="https://img.shields.io/badge/Flutter-%2302569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter"/></a>
-</p>
+Lainnya: [ticket-website](https://github.com/Geusan31/ticket-website) · [komikinaja](https://github.com/Geusan31/komikinaja)
 
-<p align="center">
-  <a href="https://nodejs.org/"><img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js"/></a>
-  <a href="https://expressjs.com/"><img src="https://img.shields.io/badge/Express-%23404d59?style=for-the-badge&logo=express&logoColor=%2361DAFB" alt="Express.js"/></a>
-  <a href="https://laravel.com/"><img src="https://img.shields.io/badge/Laravel-%23FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel"/></a>
-  <a href="https://www.prisma.io/"><img src="https://img.shields.io/badge/Prisma-3982CE?style=for-the-badge&logo=prisma&logoColor=white" alt="Prisma"/></a>
-</p>
+## 🤝 Kolaborasi Tim
+**[Sevent-X Frontend](https://github.com/Research-and-Creativity/frontend_sevent-x)**, dikerjakan lewat alur pull request:
+- Halaman register, login, dan reset password sesuai desain
+- Dashboard admin, detail tim, dan filter
+- Optimasi metadata SEO dan integrasi Vercel Analytics
 
-<p align="center">
-  <a href="https://www.mysql.com/"><img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"/></a>
-  <a href="https://www.postgresql.org/"><img src="https://img.shields.io/badge/PostgreSQL-%23316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/></a>
-  <a href="https://vercel.com/"><img src="https://img.shields.io/badge/Vercel-black?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel"/></a>
-  <a href="https://www.netlify.com/"><img src="https://img.shields.io/badge/Netlify-%23000000?style=for-the-badge&logo=netlify&logoColor=%2300C7B7" alt="Netlify"/></a>
-  <a href="https://postman.com/"><img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman"/></a>
-  <a href="https://www.figma.com/"><img src="https://img.shields.io/badge/Figma-%23F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="Figma"/></a>
-</p>
+## 📊 GitHub Stats
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Geusan31&theme=github_dark" width="100%" alt="ringkasan profil" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Geusan31&theme=github_dark" width="49%" alt="bahasa" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Geusan31&theme=github_dark" width="49%" alt="statistik" />
+<img src="https://streak-stats.demolab.com?user=Geusan31&theme=github-dark-blue&hide_border=true" alt="streak" />
 
----
-
+## 📈 Contribution Log
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/atlas-log?username=Geusan31&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/atlas-log?username=Geusan31&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
+  <img src="https://www.gitskins.com/api/section/atlas-log?username=Geusan31&mode=dark&v=2026-11-11" width="100%" alt="Aktivitas kontribusi 26 minggu terakhir" />
 </picture>
 
-<p align="center">
-  <a href="https://u8views.com/github/Geusan31"><img src="https://u8views.com/api/v1/github/profiles/85786160/views/day-week-month-total-count.svg" alt="Profile views" /></a>
-</p>
+## 🐍 Contribution Snake
+<img src="https://raw.githubusercontent.com/Geusan31/geusan31/output/github-snake.svg" width="100%" alt="snake" />
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Geusan31/geusan31/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Geusan31/geusan31/output/github-snake.svg" />
-    <img alt="GitHub contribution snake" src="https://raw.githubusercontent.com/Geusan31/geusan31/output/github-snake.svg" />
-  </picture>
-</p>
+## 📬 Ayo Ngobrol
+Punya ide project atau mau kolaborasi? Kirim email ke [edurais.ariadaffa@gmail.com](mailto:edurais.ariadaffa@gmail.com) atau lihat [portfolio saya](https://geusanedurais.vercel.app/).
 
----
-
-<sub>Project Map · drawn from my public repositories · made with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub>
+</div>
