@@ -189,7 +189,7 @@ def banner(t):
         + f'<g class="i">{text(48, 62, "@" + USER, 15, t["accent"], MONO)}'
         + text(48, 118, "Geusan Edurais Aria Daffa", 44, t["txt"], bold) + "</g>"
         + '<g class="i" style="animation-delay:.2s">'
-        + text(48, 154, "Front-end engineer and fullstack developer",
+        + text(48, 154, "Front-end and full-stack developer",
                18, t["dim"])
         + "</g>"
         + f'<path d="M48 188H700" stroke="{t["line"]}"/>'

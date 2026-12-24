@@ -1,6 +1,6 @@
 <div align="center">
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg"><img src="assets/banner-light.svg" alt="Geusan Edurais Aria Daffa, front-end engineer and fullstack developer" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg"><img src="assets/banner-light.svg" alt="Geusan Edurais Aria Daffa, front-end and full-stack developer" width="100%"></picture>
 
 <p align="center">
 <a href="https://geusanedurais.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-238636?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>&nbsp;<a href="https://www.linkedin.com/in/geusanedurais"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyBmaWxsPSJ3aGl0ZSIgcm9sZT0iaW1nIiB2aWV3Qm94PSIwIDAgMjQgMjQiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI%2BPHRpdGxlPkxpbmtlZEluPC90aXRsZT48cGF0aCBkPSJNMjAuNDQ3IDIwLjQ1MmgtMy41NTR2LTUuNTY5YzAtMS4zMjgtLjAyNy0zLjAzNy0xLjg1Mi0zLjAzNy0xLjg1MyAwLTIuMTM2IDEuNDQ1LTIuMTM2IDIuOTM5djUuNjY3SDkuMzUxVjloMy40MTR2MS41NjFoLjA0NmMuNDc3LS45IDEuNjM3LTEuODUgMy4zNy0xLjg1IDMuNjAxIDAgNC4yNjcgMi4zNyA0LjI2NyA1LjQ1NXY2LjI4NnpNNS4zMzcgNy40MzNjLTEuMTQ0IDAtMi4wNjMtLjkyNi0yLjA2My0yLjA2NSAwLTEuMTM4LjkyLTIuMDYzIDIuMDYzLTIuMDYzIDEuMTQgMCAyLjA2NC45MjUgMi4wNjQgMi4wNjMgMCAxLjEzOS0uOTI1IDIuMDY1LTIuMDY0IDIuMDY1em0xLjc4MiAxMy4wMTlIMy41NTVWOWgzLjU2NHYxMS40NTJ6TTIyLjIyNSAwSDEuNzcxQy43OTIgMCAwIC43NzQgMCAxLjcyOXYyMC41NDJDMCAyMy4yMjcuNzkyIDI0IDEuNzcxIDI0aDIwLjQ1MUMyMy4yIDI0IDI0IDIzLjIyNyAyNCAyMi4yNzFWMS43MjlDMjQgLjc3NCAyMy4yIDAgMjIuMjIyIDBoLjAwM3oiLz48L3N2Zz4%3D&logoColor=white" alt="LinkedIn"></a>&nbsp;<a href="mailto:edurais.ariadaffa@gmail.com"><img src="https://img.shields.io/badge/Email_me-30363D?style=for-the-badge&logo=gmail&logoColor=white" alt="Email me"></a>
@@ -10,7 +10,7 @@
 
 ## `01` ▸ About
 
-I am a Software Engineering student at Telkom University Purwokerto, Indonesia, and a front-end engineer and fullstack developer. I build interfaces from designs, then carry the work through the API, the database, and the mobile app. Most of my work happens in teams through branches, reviews, and pull requests.
+I'm a front-end and full-stack developer and a Software Engineering student at Telkom University Purwokerto, Indonesia. I build interfaces from designs, then carry the work through the API, the database, and the mobile app. Most of my work happens in teams through branches, reviews, and pull requests.
 
 ## `02` ▸ Tech stack
 
@@ -20,11 +20,11 @@ I am a Software Engineering student at Telkom University Purwokerto, Indonesia, 
 
 ### ▸ Backend
 
-![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white) ![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white) ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white) ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white) ![Livewire](https://img.shields.io/badge/Livewire-4E56A6?style=flat-square&logo=livewire&logoColor=white) ![REST API](https://img.shields.io/badge/REST%20API-005571?style=flat-square) ![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=flat-square&logo=swagger&logoColor=black) ![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white) ![Passport](https://img.shields.io/badge/Passport-34E27A?style=flat-square&logo=passport&logoColor=black)
+![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white) ![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white) ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white) ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white) ![Livewire](https://img.shields.io/badge/Livewire-4E56A6?style=flat-square&logo=livewire&logoColor=white) ![REST API](https://img.shields.io/badge/REST%20API-005571?style=flat-square) ![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=flat-square&logo=swagger&logoColor=black) ![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white) ![Passport](https://img.shields.io/badge/Passport-34E27A?style=flat-square&logo=passport&logoColor=black) ![Axios](https://img.shields.io/badge/Axios-5A29E4?style=flat-square&logo=axios&logoColor=white) ![CORS](https://img.shields.io/badge/CORS-005571?style=flat-square) ![bcrypt](https://img.shields.io/badge/bcrypt-1B5E20?style=flat-square) ![Multer](https://img.shields.io/badge/Multer-000000?style=flat-square) ![Laravel Sanctum](https://img.shields.io/badge/Laravel%20Sanctum-FF2D20?style=flat-square&logo=laravel&logoColor=white) ![Supertest](https://img.shields.io/badge/Supertest-1F2937?style=flat-square)
 
 ### ▸ Database
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white) ![Firebase](https://img.shields.io/badge/Firebase-DD2C00?style=flat-square&logo=firebase&logoColor=white) ![Hive](https://img.shields.io/badge/Hive-FFC107?style=flat-square)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white) ![Firebase](https://img.shields.io/badge/Firebase-DD2C00?style=flat-square&logo=firebase&logoColor=white) ![Hive](https://img.shields.io/badge/Hive-FFC107?style=flat-square) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white) ![get_storage](https://img.shields.io/badge/get_storage-8A2BE2?style=flat-square) ![Shared Preferences](https://img.shields.io/badge/Shared%20Preferences-3DDC84?style=flat-square)
 
 ### ▸ Mobile
 
@@ -36,11 +36,11 @@ I am a Software Engineering student at Telkom University Purwokerto, Indonesia, 
 
 ### ▸ Testing
 
-![Jest](https://img.shields.io/badge/Jest-C21325?style=flat-square&logo=jest&logoColor=white) ![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white) ![Testing Library](https://img.shields.io/badge/Testing%20Library-E33332?style=flat-square&logo=testinglibrary&logoColor=white) ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square) ![PHPUnit](https://img.shields.io/badge/PHPUnit-366488?style=flat-square) ![Pest](https://img.shields.io/badge/Pest-F471B5?style=flat-square)
+![Jest](https://img.shields.io/badge/Jest-C21325?style=flat-square&logo=jest&logoColor=white) ![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white) ![Testing Library](https://img.shields.io/badge/Testing%20Library-E33332?style=flat-square&logo=testinglibrary&logoColor=white) ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square) ![PHPUnit](https://img.shields.io/badge/PHPUnit-366488?style=flat-square) ![Pest](https://img.shields.io/badge/Pest-F471B5?style=flat-square) ![Flutter Test](https://img.shields.io/badge/Flutter%20Test-02569B?style=flat-square&logo=flutter&logoColor=white) ![Mockery](https://img.shields.io/badge/Mockery-1F2937?style=flat-square) ![Faker](https://img.shields.io/badge/Faker-FF6C37?style=flat-square)
 
 ### ▸ DevOps & tools
 
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white) ![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=flat-square&logo=netlify&logoColor=white) ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white) ![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=flat-square&logo=netlify&logoColor=white) ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white) ![ESLint](https://img.shields.io/badge/ESLint-4B32C3?style=flat-square&logo=eslint&logoColor=white) ![TypeScript ESLint](https://img.shields.io/badge/TypeScript%20ESLint-3178C6?style=flat-square&logo=eslint&logoColor=white) ![Laravel Sail](https://img.shields.io/badge/Laravel%20Sail-FF2D20?style=flat-square&logo=laravel&logoColor=white) ![Prettier](https://img.shields.io/badge/Prettier-F7B93E?style=flat-square&logo=prettier&logoColor=black)
 
 ## `03` ▸ Projects · *where I commit the most*
 
@@ -101,8 +101,6 @@ I am a Software Engineering student at Telkom University Purwokerto, Indonesia, 
 
 | Project | What it is | Languages | My commits |
 |:--|:--|:--|--:|
-| [frontend_sevent-x](https://github.com/Research-and-Creativity/frontend_sevent-x) | National competition platform: registration, team and project management, judging console, and admin panel (Next.js) | TypeScript | 362 |
-| [company-profile](https://github.com/Research-and-Creativity/company-profile) | Official site of the Software Engineering student cabinet (React, Vite, Tailwind) | TypeScript | 110 |
 | [zescore](https://github.com/Research-and-Creativity/zescore) | Expo scoring and voting: public pages, judging kiosk, and admin dashboard (React, Vite) | TypeScript | 53 |
 | [zescore-api](https://github.com/Research-and-Creativity/zescore-api) | REST API behind ZeScore (Express, Prisma, PostgreSQL) | TypeScript | 36 |
 | [undangan-digital](https://github.com/Research-and-Creativity/undangan-digital) | Digital invitation templates (Next.js) | JavaScript | 13 |
@@ -112,16 +110,12 @@ I am a Software Engineering student at Telkom University Purwokerto, Indonesia, 
 
 | Project | What it is | Languages | My commits |
 |:--|:--|:--|--:|
-| [MobileApps_MIS](https://github.com/bisaqris/MobileApps_MIS) | Responsive Flutter app for the Makromedia Integrated System: dashboard, charts, and project calendar | Dart | 123 |
-| [Frontend_Makromedia-Integrated-System](https://github.com/bisaqris/Frontend_Makromedia-Integrated-System) | Projects, quotations, invoices, and approvals with role-based access (Next.js) | TypeScript | 100 |
 | [ToDoListHarian](https://github.com/bisaqris/ToDoListHarian) | Daily to-do app with JWT authentication and role-based access (React, Express, PostgreSQL) | JavaScript | 17 |
 | [fe_switchfest2025](https://github.com/bisaqris/fe_switchfest2025) | Dashboard with calendar and charts (Next.js) | TypeScript | 7 |
 
 ### [App-Posyandu](https://github.com/App-Posyandu)
 
-| Project | What it is | Languages | My commits |
-|:--|:--|:--|--:|
-| [web-posyandu](https://github.com/App-Posyandu/web-posyandu) | Village health post system with public service requests, QR tracking, and admin monitoring (Laravel, Livewire) | PHP, Blade, JavaScript | 223 |
+Featured above: [Web Posyandu](https://github.com/App-Posyandu/web-posyandu) in `03 ▸ Projects`.
 
 ## `05` ▸ GitHub summary
 
