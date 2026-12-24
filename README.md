@@ -2,7 +2,9 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg"><img src="assets/banner-light.svg" alt="Geusan Edurais Aria Daffa, front-end engineer and fullstack developer" width="100%"></picture>
 
-[Portfolio](https://geusanedurais.vercel.app/) &nbsp;·&nbsp; [Email](mailto:edurais.ariadaffa@gmail.com)
+<p align="center">
+<a href="https://geusanedurais.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-238636?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>&nbsp;<a href="https://www.linkedin.com/in/geusanedurais"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyBmaWxsPSJ3aGl0ZSIgcm9sZT0iaW1nIiB2aWV3Qm94PSIwIDAgMjQgMjQiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI%2BPHRpdGxlPkxpbmtlZEluPC90aXRsZT48cGF0aCBkPSJNMjAuNDQ3IDIwLjQ1MmgtMy41NTR2LTUuNTY5YzAtMS4zMjgtLjAyNy0zLjAzNy0xLjg1Mi0zLjAzNy0xLjg1MyAwLTIuMTM2IDEuNDQ1LTIuMTM2IDIuOTM5djUuNjY3SDkuMzUxVjloMy40MTR2MS41NjFoLjA0NmMuNDc3LS45IDEuNjM3LTEuODUgMy4zNy0xLjg1IDMuNjAxIDAgNC4yNjcgMi4zNyA0LjI2NyA1LjQ1NXY2LjI4NnpNNS4zMzcgNy40MzNjLTEuMTQ0IDAtMi4wNjMtLjkyNi0yLjA2My0yLjA2NSAwLTEuMTM4LjkyLTIuMDYzIDIuMDYzLTIuMDYzIDEuMTQgMCAyLjA2NC45MjUgMi4wNjQgMi4wNjMgMCAxLjEzOS0uOTI1IDIuMDY1LTIuMDY0IDIuMDY1em0xLjc4MiAxMy4wMTlIMy41NTVWOWgzLjU2NHYxMS40NTJ6TTIyLjIyNSAwSDEuNzcxQy43OTIgMCAwIC43NzQgMCAxLjcyOXYyMC41NDJDMCAyMy4yMjcuNzkyIDI0IDEuNzcxIDI0aDIwLjQ1MUMyMy4yIDI0IDI0IDIzLjIyNyAyNCAyMi4yNzFWMS43MjlDMjQgLjc3NCAyMy4yIDAgMjIuMjIyIDBoLjAwM3oiLz48L3N2Zz4%3D&logoColor=white" alt="LinkedIn"></a>&nbsp;<a href="mailto:edurais.ariadaffa@gmail.com"><img src="https://img.shields.io/badge/Email_me-30363D?style=for-the-badge&logo=gmail&logoColor=white" alt="Email me"></a>
+</p>
 
 </div>
 
@@ -120,10 +122,6 @@ I am a Software Engineering student at Telkom University Purwokerto, Indonesia, 
 | Project | What it is | Languages | My commits |
 |:--|:--|:--|--:|
 | [web-posyandu](https://github.com/App-Posyandu/web-posyandu) | Village health post system with public service requests, QR tracking, and admin monitoring (Laravel, Livewire) | PHP, Blade, JavaScript | 223 |
-
-### [Web Programming SE-08-01](https://github.com/PPW-SE-08-01)
-
-Course organization. Five lab assignments merged, covering HTML, CSS, Tailwind, the Fetch API, and React.
 
 ## `05` ▸ GitHub summary
 
