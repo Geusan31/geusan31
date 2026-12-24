@@ -1,94 +1,160 @@
 <h1 align="center">
-  <img src="https://media.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif" width="35" style="vertical-align:middle"/> Hi there! I'm Geusan Edurais Aria Daffa
+  <img src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=3B82F6&center=true&vCenter=true&width=600&lines=Geusan+Edurais+Aria+Daffa;Fullstack+Developer+%7C+Indonesia;Software+Engineering+Student+@+Telkom+University+Purwokerto" alt="Typing SVG" />
 </h1>
 
 <p align="center">
-  💻 Front-End Developer &nbsp; | &nbsp; 🇮🇩 From Indonesia &nbsp; | &nbsp; 🎓 Software Engineering Student at Telkom University Purwokerto
+  <a href="https://www.linkedin.com/in/geusanedurais" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="https://www.instagram.com/raissan_31/" target="_blank">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
+  </a>
+  <a href="https://geusanedurais.vercel.app/" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
+  </a>
+  <a href="mailto:edurais.ariadaffa@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
 </p>
+
 <p align="center">
-  <i>I enjoy building intuitive and dynamic user interfaces, bringing digital ideas to life with code.</i>
+  <i>I build full-stack web applications — from database design and API architecture to responsive interfaces — delivering complete, production-ready products end to end.</i>
 </p>
 
 ---
 
-### 🔗 Let's Connect
+<h2 align="center">🛠️ Tech Stack</h2>
 
-<p align="left">
-  <a href="https://www.linkedin.com/in/geusanedurais" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="https://www.instagram.com/raissan_31/" target="_blank"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/></a>
-  <a href="https://geusanedurais.vercel.app/" target="_blank"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white"/></a>
-  <a href="mailto:edurais.ariadaffa@gmail.com" target="_blank"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+<p align="center">
+  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer">
+    <img src="https://skillicons.dev/icons?i=js,ts,php,dart,mysql,postgres,prisma,nodejs,express,laravel,nextjs,react,tailwind,daisyui,flutter,figma,postman,github,vercel,netlify" alt="Tech stack icons" />
+  </a>
 </p>
 
----
-
-### 💻 Tech Stack & Tools
+<details>
+  <summary><b>Detail stack per kategori</b></summary>
 
 <table>
   <tr>
-    <td valign="top" width="50%">
+    <td valign="top" width="33%">
       <h4>🌐 Languages</h4>
-      <p>
-        <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E" alt="JavaScript"/></a>
-        <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"/></a>
-        <a href="https://www.php.net" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white" alt="PHP"/></a>
-      </p>
+      <ul>
+        <li><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript">JavaScript</a></li>
+        <li><a href="https://www.typescriptlang.org/">TypeScript</a></li>
+        <li><a href="https://www.php.net/">PHP</a></li>
+        <li><a href="https://dart.dev/">Dart</a></li>
+        <li><a href="https://www.postgresql.org/">SQL</a></li>
+      </ul>
     </td>
-    <td valign="top" width="50%">
-      <h4>🛠️ Frameworks & Libraries</h4>
-      <p>
-        <a href="https://nextjs.org/" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white" alt="Next JS"/></a>
-        <a href="https://laravel.com/" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/laravel-%23FF2D20.svg?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel"/></a>
-        <a href="https://expressjs.com" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB" alt="Express.js"/></a>
-        <a href="https://flutter.dev" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white" alt="Flutter"/></a>
-        <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="TailwindCSS"/></a>
-        <a href="https://daisyui.com/" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/daisyui-5A0EF8?style=for-the-badge&logo=daisyui&logoColor=white" alt="DaisyUI"/></a>
-      </p>
+    <td valign="top" width="33%">
+      <h4>🖥️ Frontend</h4>
+      <ul>
+        <li><a href="https://nextjs.org/">Next.js</a></li>
+        <li><a href="https://react.dev/">React</a></li>
+        <li><a href="https://tailwindcss.com/">Tailwind CSS</a></li>
+        <li><a href="https://daisyui.com/">DaisyUI</a></li>
+        <li><a href="https://flutter.dev/">Flutter</a></li>
+      </ul>
+    </td>
+    <td valign="top" width="33%">
+      <h4>⚙️ Backend</h4>
+      <ul>
+        <li><a href="https://laravel.com/">Laravel</a></li>
+        <li><a href="https://expressjs.com/">Express.js</a></li>
+        <li><a href="https://nodejs.org/">Node.js</a></li>
+        <li><a href="https://www.prisma.io/">Prisma</a></li>
+      </ul>
     </td>
   </tr>
   <tr>
-    <td valign="top" width="50%">
-      <h4>🗄️ Databases</h4>
-      <p>
-        <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"/></a>
-        <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white" alt="Postgres"/></a>
-        <a href="https://www.prisma.io/" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/Prisma-3982CE?style=for-the-badge&logo=Prisma&logoColor=white" alt="Prisma"/></a>
-      </p>
+    <td valign="top" width="33%">
+      <h4>🗄️ Database</h4>
+      <ul>
+        <li><a href="https://www.mysql.com/">MySQL</a></li>
+        <li><a href="https://www.postgresql.org/">PostgreSQL</a></li>
+      </ul>
     </td>
-    <td valign="top" width="50%">
+    <td valign="top" width="33%">
       <h4>🚀 Tools & Hosting</h4>
-      <p>
-        <a href="https://git-scm.com/" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white" alt="Git"/></a>
-        <a href="https://github.com/" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
-        <a href="https://www.figma.com/" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white" alt="Figma"/></a>
-        <a href="https://postman.com" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman"/></a>
-        <br>
-        <a href="https://pages.github.com/" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/github%20pages-121013?style=for-the-badge&logo=github&logoColor=white" alt="Github Pages"/></a>
-        <a href="https://vercel.com/" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel"/></a>
-        <a href="https://www.netlify.com/" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7" alt="Netlify"/></a>
-      </p>
+      <ul>
+        <li><a href="https://git-scm.com/">Git</a></li>
+        <li><a href="https://github.com/">GitHub</a></li>
+        <li><a href="https://www.figma.com/">Figma</a></li>
+        <li><a href="https://postman.com/">Postman</a></li>
+        <li><a href="https://vercel.com/">Vercel</a></li>
+        <li><a href="https://www.netlify.com/">Netlify</a></li>
+        <li><a href="https://pages.github.com/">GitHub Pages</a></li>
+      </ul>
+    </td>
+    <td valign="top" width="33%">
+      <h4>📱 Mobile</h4>
+      <ul>
+        <li><a href="https://flutter.dev/">Flutter</a></li>
+      </ul>
     </td>
   </tr>
 </table>
 
+</details>
+
 ---
 
-### 📈 Github Stats
+<h2 align="center">🚀 Featured Projects</h2>
 
 <p align="center">
-  <a href="https://u8views.com/github/Geusan31"><img src="https://u8views.com/api/v1/github/profiles/85786160/views/day-week-month-total-count.svg"</a>
+  <a href="https://github.com/Geusan31/komikinaja" target="_blank">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Geusan31&repo=komikinaja&theme=tokyonight&show_owner=true" alt="komikinaja" />
+  </a>
+  <a href="https://github.com/Geusan31/recipe_mate" target="_blank">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Geusan31&repo=recipe_mate&theme=tokyonight&show_owner=true" alt="recipe_mate" />
+  </a>
+  <a href="https://github.com/Geusan31/recipe_mate_backend" target="_blank">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Geusan31&repo=recipe_mate_backend&theme=tokyonight&show_owner=true" alt="recipe_mate_backend" />
+  </a>
+  <a href="https://github.com/Geusan31/indo-kreasi" target="_blank">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Geusan31&repo=indo-kreasi&theme=tokyonight&show_owner=true" alt="indo-kreasi" />
+  </a>
+</p>
+
+> **Fullstack spotlight:** `recipe_mate` &rarr; `recipe_mate_backend` — a complete recipe app with a Next.js frontend and a TypeScript/Express backend, showcasing end-to-end fullstack development.
+
+---
+
+<h2 align="center">📊 GitHub Stats</h2>
+
+<p align="center">
+  <a href="https://github.com/Geusan31">
+    <img src="https://github-readme-stats.vercel.app/api?username=Geusan31&show_icons=true&theme=tokyonight&count_private=false&hide_rank=false" alt="Geusan31's GitHub stats" />
+  </a>
+  <a href="https://github.com/Geusan31">
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Geusan31&theme=tokyonight&layout=compact&hide=html,css" alt="Top languages" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Geusan31">
+    <img src="https://streak-stats.demolab.com/?user=Geusan31&theme=tokyonight&hide_border=true&date_format=M%20j%20%5B%40%20YY%5D" alt="GitHub Streak" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://u8views.com/github/Geusan31">
+    <img src="https://u8views.com/api/v1/github/profiles/85786160/views/day-week-month-total-count.svg" alt="Profile views" />
+  </a>
+</p>
+
+---
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Geusan31/geusan31/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Geusan31/geusan31/output/github-snake.svg" />
+    <img alt="GitHub contribution snake" src="https://raw.githubusercontent.com/Geusan31/geusan31/output/github-snake.svg" />
+  </picture>
 </p>
 
 ---
 
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/geusan31/geusan31/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/geusan31/geusan31/output/github-snake.svg" />
-    <img alt="github-snake" src="https://raw.githubusercontent.com/geusan31/geusan31/output/github-snake.svg" />
-  </picture>
+  <sub>Built with ❤️ by <b>Geusan Edurais Aria Daffa</b> — Fullstack Developer from Purwokerto, Indonesia</sub>
 </div>
-
----
-
-<!-- Created by Geusan Edurais Aria Daffa --!>
