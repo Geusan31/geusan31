@@ -1,101 +1,149 @@
 <div align="center">
 
-<img src="assets/banner.svg" width="100%" alt="Geusan Edurais Aria Daffa - Fullstack Developer · SE Student @ Tel-U" />
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg"><img src="assets/banner-light.svg" alt="Geusan Edurais Aria Daffa, front-end engineer and fullstack developer" width="100%"></picture>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-8957e5?style=for-the-badge&logo=vercel&logoColor=white)](https://geusanedurais.vercel.app/)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:edurais.ariadaffa@gmail.com)
-![Views](https://komarev.com/ghpvc/?username=Geusan31&style=for-the-badge&color=8957e5)
+[Portfolio](https://geusanedurais.vercel.app/) &nbsp;·&nbsp; [Email](mailto:edurais.ariadaffa@gmail.com)
 
-## 👨‍💻 Tentang Saya
-Halo! Saya **Geusan Edurais Aria Daffa**, **Fullstack Developer** dari Indonesia dan mahasiswa Software Engineering di Telkom University Purwokerto. Saya senang membangun produk digital utuh — dari database dan API hingga antarmuka yang dinamis dan intuitif, lalu mewujudkan ide jadi kode.
+</div>
 
-```ts
-const geusan = {
-  role: "Fullstack Developer",
-  web: ["Next.js", "React", "TypeScript", "Tailwind"],
-  backend: ["NestJS", "Express", "Laravel"],
-  mobile: ["Flutter"],
-  data: ["PostgreSQL", "MySQL", "Prisma"],
-};
-```
+## `01` ▸ About
 
-## ⚡ Apa yang bisa saya kerjakan
-<img src="assets/skills.svg" width="100%" alt="Front-End, Backend, Laravel, Mobile, Database, Design" />
+I am a Software Engineering student at Telkom University Purwokerto, Indonesia, and a front-end engineer and fullstack developer. I build interfaces from designs, then carry the work through the API, the database, and the mobile app. Most of my work happens in teams through branches, reviews, and pull requests.
 
-## 🧰 Tech Stack
-<img src="https://skillicons.dev/icons?i=js,ts,php,react,nextjs,tailwind,laravel,express,nestjs,flutter,mysql,postgres,prisma,git,github,figma,postman,vercel,netlify&perline=7" alt="tech stack" />
+## `02` ▸ Tech stack
 
-## 🚀 Project Pilihan
+### ▸ Frontend
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white) ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white) ![Sass](https://img.shields.io/badge/Sass-CC6699?style=flat-square&logo=sass&logoColor=white) ![Mantine](https://img.shields.io/badge/Mantine-339AF0?style=flat-square&logo=mantine&logoColor=white) ![shadcn/ui](https://img.shields.io/badge/shadcn%2Fui-000000?style=flat-square&logo=shadcnui&logoColor=white) ![Radix UI](https://img.shields.io/badge/Radix%20UI-161618?style=flat-square&logo=radixui&logoColor=white) ![Blade](https://img.shields.io/badge/Blade-FF2D20?style=flat-square&logo=laravel&logoColor=white) ![Alpine.js](https://img.shields.io/badge/Alpine.js-8BC0D0?style=flat-square&logo=alpinedotjs&logoColor=black) ![jQuery](https://img.shields.io/badge/jQuery-0769AD?style=flat-square&logo=jquery&logoColor=white) ![React Router](https://img.shields.io/badge/React%20Router-CA4245?style=flat-square&logo=reactrouter&logoColor=white) ![TanStack Query](https://img.shields.io/badge/TanStack%20Query-FF4154?style=flat-square&logo=reactquery&logoColor=white) ![Zustand](https://img.shields.io/badge/Zustand-443E38?style=flat-square) ![React Hook Form](https://img.shields.io/badge/React%20Hook%20Form-EC5990?style=flat-square&logo=reacthookform&logoColor=white) ![Zod](https://img.shields.io/badge/Zod-3E67B1?style=flat-square&logo=zod&logoColor=white) ![Framer Motion](https://img.shields.io/badge/Framer%20Motion-0055FF?style=flat-square&logo=framer&logoColor=white) ![GSAP](https://img.shields.io/badge/GSAP-0AE448?style=flat-square&logo=gsap&logoColor=black) ![Recharts](https://img.shields.io/badge/Recharts-8884D8?style=flat-square) ![Chart.js](https://img.shields.io/badge/Chart.js-FF6384?style=flat-square&logo=chartdotjs&logoColor=white) ![Tiptap](https://img.shields.io/badge/Tiptap-000000?style=flat-square&logo=tiptap&logoColor=white)
+
+### ▸ Backend
+
+![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white) ![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white) ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white) ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white) ![Livewire](https://img.shields.io/badge/Livewire-4E56A6?style=flat-square&logo=livewire&logoColor=white) ![REST API](https://img.shields.io/badge/REST%20API-005571?style=flat-square) ![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=flat-square&logo=swagger&logoColor=black) ![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white) ![Passport](https://img.shields.io/badge/Passport-34E27A?style=flat-square&logo=passport&logoColor=black)
+
+### ▸ Database
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white) ![Firebase](https://img.shields.io/badge/Firebase-DD2C00?style=flat-square&logo=firebase&logoColor=white) ![Hive](https://img.shields.io/badge/Hive-FFC107?style=flat-square)
+
+### ▸ Mobile
+
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white) ![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white) ![React Native](https://img.shields.io/badge/React%20Native-20232A?style=flat-square&logo=react&logoColor=white) ![GetX](https://img.shields.io/badge/GetX-8A2BE2?style=flat-square) ![Riverpod](https://img.shields.io/badge/Riverpod-2D7FF9?style=flat-square) ![BLoC](https://img.shields.io/badge/BLoC-13B9FD?style=flat-square) ![Dio](https://img.shields.io/badge/Dio-1C3A5E?style=flat-square)
+
+### ▸ AI & integrations
+
+![Gemini API](https://img.shields.io/badge/Gemini%20API-8E75B2?style=flat-square&logo=googlegemini&logoColor=white) ![MediaPipe](https://img.shields.io/badge/MediaPipe-0097A7?style=flat-square&logo=mediapipe&logoColor=white) ![Midtrans](https://img.shields.io/badge/Midtrans-002855?style=flat-square) ![Web3 (wagmi/viem)](https://img.shields.io/badge/Web3%20%28wagmi%2Fviem%29-1C1B1F?style=flat-square&logo=ethereum&logoColor=white)
+
+### ▸ Testing
+
+![Jest](https://img.shields.io/badge/Jest-C21325?style=flat-square&logo=jest&logoColor=white) ![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white) ![Testing Library](https://img.shields.io/badge/Testing%20Library-E33332?style=flat-square&logo=testinglibrary&logoColor=white) ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square) ![PHPUnit](https://img.shields.io/badge/PHPUnit-366488?style=flat-square) ![Pest](https://img.shields.io/badge/Pest-F471B5?style=flat-square)
+
+### ▸ DevOps & tools
+
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white) ![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=flat-square&logo=netlify&logoColor=white) ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
+
+## `03` ▸ Projects · *where I commit the most*
+
 <table>
 <tr>
 <td width="50%" valign="top">
-
-### 🎮 [Indo Kreasi](https://github.com/Geusan31/indo-kreasi)
-Website studio game bergaya voxel 3D, dengan pencarian dan filter katalog game.<br/><br/>`React 19` `Vite` `TypeScript`
-
+<h3><a href="https://github.com/Research-and-Creativity/frontend_sevent-x">Sevent-X</a></h3>
+<p><code>Research and Creativity · Aug 2026 – Present</code></p>
+<p>Platform for a national competition: sign-up, team submissions, judging, and an <b>admin console</b>. My work covers authentication, dashboards, and performance.</p>
+<p><code>Next.js</code> <code>TypeScript</code> <code>Tailwind</code></p>
+<p><sub>362 commits by me</sub></p>
 </td>
 <td width="50%" valign="top">
-
-### 🍳 [RecipeMate API](https://github.com/Geusan31/recipe_mate_backend)
-REST API resep dengan CRUD lengkap, arsitektur MVC, dan penanganan error.<br/><br/>`NestJS` `TypeScript`
-
+<h3><a href="https://github.com/App-Posyandu/web-posyandu">Web Posyandu</a></h3>
+<p><code>App-Posyandu · Oct 2025 – Jul 2026</code></p>
+<p>Service system for village health posts, where residents submit requests and <b>track them by QR code</b>. My work covers requests, users, and the move to Livewire.</p>
+<p><code>Laravel</code> <code>Livewire</code> <code>PHP</code></p>
+<p><sub>223 commits by me</sub></p>
 </td>
 </tr>
 <tr>
-<td valign="top">
-
-### 📚 [Gemar Baca](https://github.com/Geusan31/gemarbaca)
-Perpustakaan digital supaya membaca lebih mudah tanpa harus ke perpustakaan fisik.
-
+<td width="50%" valign="top">
+<h3><a href="https://github.com/bisaqris/MobileApps_MIS">MIS Mobile</a></h3>
+<p><code>bisaqris · Nov 2026 – Present</code></p>
+<p>Project management for <b>phone, tablet, and web</b> from one codebase, with project CRUD, approvals, and API integration.</p>
+<p><code>Flutter</code> <code>Dart</code> <code>REST API</code></p>
+<p><sub>123 commits by me</sub></p>
 </td>
-<td valign="top">
-
-### 🎬 [Miraeflix](https://github.com/Geusan31/miraeflix)
-Project yang dibangun dengan Dart.<br/><br/>`Dart`
-
+<td width="50%" valign="top">
+<h3><a href="https://github.com/Geusan31/ticket-website">Ticket Website</a></h3>
+<p><code>Personal project · Oct 2023</code></p>
+<p>Ticketing web application built on <b>Laravel 10</b> with Blade views and Tailwind components.</p>
+<p><code>Laravel</code> <code>Blade</code> <code>Tailwind</code></p>
+<p><sub>115 commits by me</sub></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/Research-and-Creativity/company-profile">Software Engineering Cabinet</a></h3>
+<p><code>Research and Creativity · Jan – Jun 2026</code></p>
+<p>Official website of the student cabinet. My work covers <b>accessibility, SEO, and responsive layouts</b>.</p>
+<p><code>React</code> <code>TypeScript</code> <code>SEO</code></p>
+<p><sub>110 commits by me</sub></p>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/bisaqris/Frontend_Makromedia-Integrated-System">Makromedia Integrated System</a></h3>
+<p><code>bisaqris · Aug 2026 – Present</code></p>
+<p>Front end for projects, quotations, invoices, and approvals, with <b>role-based access</b>.</p>
+<p><code>Next.js</code> <code>TypeScript</code> <code>RBAC</code></p>
+<p><sub>100 commits by me</sub></p>
 </td>
 </tr>
 </table>
 
-Lainnya: [ticket-website](https://github.com/Geusan31/ticket-website) · [komikinaja](https://github.com/Geusan31/komikinaja)
+## `04` ▸ Organizations
 
-## 🤝 Kontribusi di Organisasi
-**136 pull request di-merge** di 4 organisasi (data publik per Desember 2026).
+### [Research and Creativity](https://github.com/Research-and-Creativity)
 
-### 🔬 [Research and Creativity](https://github.com/Research-and-Creativity) · 82 PR
-| Repo | PR | Yang dikerjakan |
-|---|:-:|---|
-| [company-profile](https://github.com/Research-and-Creativity/company-profile) | 26 | Aksesibilitas, SEO, responsif, refactor |
-| [frontend_sevent-x](https://github.com/Research-and-Creativity/frontend_sevent-x) | 20 | Auth, dashboard, timeline, performa |
-| [zescore](https://github.com/Research-and-Creativity/zescore) | 15 | Voting kiosk, export Excel |
-| [zescore-api](https://github.com/Research-and-Creativity/zescore-api) | 11 | Rekap vote, CORS, deployment |
-| [undangan-digital](https://github.com/Research-and-Creativity/undangan-digital) | 9 | Template undangan, settings, optimasi gambar |
-| [sekilasinfo](https://github.com/Research-and-Creativity/sekilasinfo) | 1 | Link layanan dan logo |
+| Project | What it is | Languages | My commits |
+|:--|:--|:--|--:|
+| [frontend_sevent-x](https://github.com/Research-and-Creativity/frontend_sevent-x) | National competition platform: registration, team and project management, judging console, and admin panel (Next.js) | TypeScript | 362 |
+| [company-profile](https://github.com/Research-and-Creativity/company-profile) | Official site of the Software Engineering student cabinet (React, Vite, Tailwind) | TypeScript | 110 |
+| [zescore](https://github.com/Research-and-Creativity/zescore) | Expo scoring and voting: public pages, judging kiosk, and admin dashboard (React, Vite) | TypeScript | 53 |
+| [zescore-api](https://github.com/Research-and-Creativity/zescore-api) | REST API behind ZeScore (Express, Prisma, PostgreSQL) | TypeScript | 36 |
+| [undangan-digital](https://github.com/Research-and-Creativity/undangan-digital) | Digital invitation templates (Next.js) | JavaScript | 13 |
+| [sekilasinfo](https://github.com/Research-and-Creativity/sekilasinfo) | Information web app (Next.js) | TypeScript | 2 |
 
-### 🧩 [bisaqris](https://github.com/bisaqris) · 29 PR
-- **Frontend Makromedia Integrated System** (16): akses berbasis role, manajemen skill dan client
-- **MobileApps MIS** (7): CRUD project, approval, integrasi API
-- **ToDoListHarian** (5) dan **fe_switchfest2025** (1)
+### [bisaqris](https://github.com/bisaqris)
 
-### 🏥 [App-Posyandu](https://github.com/App-Posyandu) · 20 PR
-- **web-posyandu**: fitur pengajuan dan user, refactor ke Livewire
+| Project | What it is | Languages | My commits |
+|:--|:--|:--|--:|
+| [MobileApps_MIS](https://github.com/bisaqris/MobileApps_MIS) | Responsive Flutter app for the Makromedia Integrated System: dashboard, charts, and project calendar | Dart | 123 |
+| [Frontend_Makromedia-Integrated-System](https://github.com/bisaqris/Frontend_Makromedia-Integrated-System) | Projects, quotations, invoices, and approvals with role-based access (Next.js) | TypeScript | 100 |
+| [ToDoListHarian](https://github.com/bisaqris/ToDoListHarian) | Daily to-do app with JWT authentication and role-based access (React, Express, PostgreSQL) | JavaScript | 17 |
+| [fe_switchfest2025](https://github.com/bisaqris/fe_switchfest2025) | Dashboard with calendar and charts (Next.js) | TypeScript | 7 |
 
-### 🎓 [Pemrograman Web SE-08-01](https://github.com/PPW-SE-08-01) · 5 PR
-- Tugas praktikum: HTML/CSS, Tailwind, Fetch API, dan React
+### [App-Posyandu](https://github.com/App-Posyandu)
 
-## 📊 GitHub Stats
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Geusan31&theme=github_dark" width="100%" alt="ringkasan profil" />
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Geusan31&theme=github_dark" width="49%" alt="bahasa" />
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Geusan31&theme=github_dark" width="49%" alt="statistik" />
-<img src="https://streak-stats.demolab.com?user=Geusan31&theme=github-dark-blue&hide_border=true" alt="streak" />
+| Project | What it is | Languages | My commits |
+|:--|:--|:--|--:|
+| [web-posyandu](https://github.com/App-Posyandu/web-posyandu) | Village health post system with public service requests, QR tracking, and admin monitoring (Laravel, Livewire) | PHP, Blade, JavaScript | 223 |
 
-## 🏙️ Kota yang Saya Bangun Tahun Ini
-<img src="https://raw.githubusercontent.com/Geusan31/Geusan31/main/profile-3d-contrib/profile-night-green.svg" width="100%" alt="kontribusi 3D" />
+### [Web Programming SE-08-01](https://github.com/PPW-SE-08-01)
 
-## 🐍 Contribution Snake
-<img src="https://raw.githubusercontent.com/Geusan31/Geusan31/output/snake.svg" width="100%" alt="snake" />
+Course organization. Five lab assignments merged, covering HTML, CSS, Tailwind, the Fetch API, and React.
 
-## 📬 Ayo Ngobrol
-Punya ide project atau mau kolaborasi? Kirim email ke [edurais.ariadaffa@gmail.com](mailto:edurais.ariadaffa@gmail.com) atau lihat [portfolio saya](https://geusanedurais.vercel.app/).
+## `05` ▸ GitHub summary
+
+<div align="center">
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Geusan31&theme=github_dark"><img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Geusan31&theme=github" alt="repos per language" width="49%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Geusan31&theme=github_dark"><img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Geusan31&theme=github" alt="most commit language" width="49%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Geusan31&theme=github_dark"><img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Geusan31&theme=github" alt="stats" width="49%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Geusan31&utcOffset=7&theme=github_dark"><img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Geusan31&utcOffset=7&theme=github" alt="productive time" width="49%"></picture>
 
 </div>
+
+## `06` ▸ A year of building
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/city-dark.svg"><img src="assets/city-light.svg" alt="3D chart of contributions over the last year" width="100%"></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/snake-dark.svg"><img src="assets/snake-light.svg" alt="Snake eating the contribution graph" width="100%"></picture>
+
+<sub>1,754 commits and 157 merged pull requests, as of December 2026. Commit counts exclude merge commits and automated snake-animation commits, and cover all branches of public repositories.</sub>
+
+## `07` ▸ Let's build something
+
+Have a product idea or a team that needs front-end or API work? [Send me an email](mailto:edurais.ariadaffa@gmail.com).
